@@ -1,10 +1,10 @@
-### Direktori Ausbildung
+### Mulai di sini
 
-- [Mulai di sini](Home)
+- [Alur pendaftaran](Home)
 - [Cari lowongan](Cari-Lowongan)
-- [Daftar langsung](Daftar-Langsung)
+- [Cara melamar](Daftar-Langsung)
 - [Dokumen dan bahasa](Dokumen-dan-Bahasa)
 - [Visa dari Indonesia](Visa-dari-Indonesia)
 - [Cek agen dan bantuan](Cek-Agen-dan-Bantuan)
 
-[Belajar bahasa Jerman](https://muhammadfahrulazwar.github.io/siap-ausbildung/belajar/)
+[Latihan bahasa Jerman A1–B2](https://muhammadfahrulazwar.github.io/siap-ausbildung/belajar/)

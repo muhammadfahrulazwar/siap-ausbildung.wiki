@@ -1,21 +1,31 @@
-Mulai dari daftar periksa Kedutaan Besar Jerman Jakarta dan ikuti instruksi kategori yang dipilih. Gunakan sumber resmi di bawah untuk nilai biaya, bukti pembiayaan, dan persyaratan terbaru.
+[Kembali ke awal](Home) · [Dokumen dan bahasa](Dokumen-dan-Bahasa)
 
-## Pilih tujuan pengajuan
+## Mulai dari Kedutaan Besar Jerman Jakarta
 
-| Situasi | Tautan resmi |
-| --- | --- |
-| Sudah mendapat kontrak atau tempat Ausbildung | Baca bagian visa untuk **mengikuti Ausbildung** pada [Make it in Germany](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training), lalu ikuti [halaman Visa Nasional Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488). |
-| Belum mendapat tempat dan ingin mencarinya di Jerman | Baca bagian **visa untuk mencari tempat Ausbildung** pada [Make it in Germany](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training). Jalur ini memiliki kriteria tersendiri, termasuk terkait usia, pendidikan, bahasa, dan kemampuan membiayai hidup. Kamu juga dapat mencari dan melamar dari Indonesia melalui [portal lowongan](Cari-Lowongan). |
-| Siap mengajukan secara daring | Buka [Consular Services Portal untuk Ausbildung](https://digital.diplo.de/aus-und-weiterbildung) melalui [pengantar pengajuan dari Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/2684270-2684270). Pilih tujuan dan perwakilan sesuai domisili. |
-| Ingin cek jadwal, proses, atau masalah umum | Buka [FAQ Visa Nasional Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/faq-visa-nasional-2482616). |
+Buka [Visa Nasional Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488) untuk cek kategori dan daftar periksa resmi. Setelah tahu kategorinya, lihat [portal pengajuan daring untuk Ausbildung](https://digital.diplo.de/aus-und-weiterbildung).
 
-## Urutan yang dapat diikuti setelah diterima
+### Pilih berdasarkan situasimu
 
-1. **Simpan bukti tempat pelatihan.** Cek kecocokan nama, posisi, tanggal mulai, dan penyelenggara pada kontrak atau surat penerimaan.
-2. **Baca daftar periksa resmi.** Siapkan paspor, bukti bahasa, dokumen pendidikan, dan bukti pembiayaan sesuai kategori. Tanyakan bila kontrak atau penerimaan belum memuat informasi yang diminta.
-3. **Ajukan lewat kanal resmi.** Unggah dokumen di portal yang ditunjuk. Jika diminta janji temu, ikuti instruksi kedutaan mengenai dokumen asli, biometrik, dan pembayaran. [Penjelasan portal dari Kementerian Luar Negeri Jerman](https://www.auswaertiges-amt.de/en/visa-service/consular-services-portal).
-4. **Pantau status pengajuan.** Gunakan akun portal resmi atau pesan dari perwakilan sesuai instruksi.
+- **Sudah punya kontrak atau tempat.** Pilih jalur **mengikuti Ausbildung**. [Cek syarat di Make it in Germany](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training).
+- **Belum punya tempat.** Kamu bisa [mencari dan melamar dari Indonesia](Cari-Lowongan). Jika ingin mencari tempat saat berada di Jerman, cek kategori **visa untuk mencari tempat Ausbildung** pada [panduan yang sama](https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training). Persyaratan usia, pendidikan, bahasa, dan pembiayaannya punya ketentuan tersendiri.
 
-Kedutaan Jerman Jakarta mengingatkan bahwa agen tidak mempunyai akses khusus untuk membagikan janji temu. Periksa instruksi langsung di [Visa Nasional Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488).
+![Dua jalur visa: sudah mendapat tempat, visa untuk mengikuti Ausbildung. Belum mendapat tempat, visa untuk mencari tempat Ausbildung. Syarat tiap jalur berbeda.](https://raw.githubusercontent.com/wiki/muhammadfahrulazwar/siap-ausbildung/assets/jalur-visa.png)
 
-[Dokumen dan bahasa](Dokumen-dan-Bahasa) · [Cek agen dan bantuan](Cek-Agen-dan-Bantuan)
+### Setelah diterima di tempat Ausbildung
+
+1. **Cocokkan kontrak atau surat penerimaan.** Periksa nama, posisi, tanggal mulai, dan nama penyelenggara.
+2. **Siapkan berkas sesuai daftar periksa.** Cek paspor, bukti bahasa, dokumen pendidikan, dan pembiayaan sesuai kategori.
+3. **Ikuti pengajuan resmi dan pantau status.** Pilih tujuan dan perwakilan sesuai domisili. Ikuti instruksi pengunggahan, janji temu, dokumen asli, biometrik, dan pembayaran bila diminta.
+
+<details>
+<summary>Tautan bantuan untuk pengajuan dan janji temu</summary>
+
+- [Panduan pengajuan daring dari Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/2684270-2684270)
+- [FAQ Visa Nasional Kedutaan Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/faq-visa-nasional-2482616)
+- [Penjelasan Consular Services Portal dari Kementerian Luar Negeri Jerman](https://www.auswaertiges-amt.de/en/visa-service/consular-services-portal)
+
+Kedutaan Jerman Jakarta mengingatkan bahwa agen tidak mempunyai akses khusus untuk membagikan janji temu. Periksa [instruksi kedutaan](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488) untuk rincian terbaru termasuk biaya dan bukti pembiayaan.
+
+</details>
+
+[Ragu dengan tawaran agen? Lihat cara mengeceknya.](Cek-Agen-dan-Bantuan)

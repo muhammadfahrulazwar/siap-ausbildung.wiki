@@ -1,31 +1,35 @@
-## Direktori pendaftaran Ausbildung di Jerman
+## Daftar Ausbildung dari Indonesia
 
-Panduan berbahasa Indonesia untuk mencari tempat Ausbildung, mengirim lamaran, dan menemukan layanan resmi saat menyiapkan dokumen atau visa. Tautan perusahaan dan sekolah dipakai untuk mencari peluang yang sedang dibuka. Jadwal dan syarat diperiksa pada iklan yang kamu pilih.
+Cari tempat Ausbildung, kirim lamaran, lalu urus visa. Pilih tahap yang sesuai dengan situasimu sekarang.
 
-### Mulai dari tahapmu
+![Alur pendaftaran: cari tempat di perusahaan atau sekolah, kirim lamaran lewat situs resminya, lalu ikuti daftar periksa visa kedutaan.](https://raw.githubusercontent.com/wiki/muhammadfahrulazwar/siap-ausbildung/assets/alur-ausbildung.png)
 
-| Kalau kamu ingin… | Buka halaman ini |
-| --- | --- |
-| Mencari lowongan dari banyak perusahaan atau program sekolah vokasi | [Cari lowongan](Cari-Lowongan) |
-| Mendaftar di situs karier perusahaan atau sekolah | [Daftar langsung](Daftar-Langsung) |
-| Menyiapkan CV, ijazah, terjemahan, atau sertifikat bahasa | [Dokumen dan bahasa](Dokumen-dan-Bahasa) |
-| Mencari informasi visa nasional dan kanal pengajuan dari Indonesia | [Visa dari Indonesia](Visa-dari-Indonesia) |
-| Memeriksa agen, tawaran, atau mencari bantuan | [Cek agen dan bantuan](Cek-Agen-dan-Bantuan) |
+### Mulai dari sini
 
-### Tautan cepat
+1. **Belum menemukan tempat?** [Cari lowongan Ausbildung](Cari-Lowongan) · Pilih profesi, kota, dan tahun mulai.
+2. **Sudah menemukan lowongan?** [Daftar langsung](Daftar-Langsung) · Buka situs karier perusahaan atau formulir resmi sekolah.
+3. **Sudah punya kontrak atau surat penerimaan?** [Urus visa dari Indonesia](Visa-dari-Indonesia) · Pilih kategori pengajuan dan cek daftar dokumen resmi.
 
-- **Lowongan perusahaan / dual** · Cari berdasarkan profesi dan kota di [Jobsuche Bundesagentur für Arbeit](https://www.arbeitsagentur.de/jobsuche/?suchbereich=ausbildung).
-- **Sekolah vokasi** · Cari program sekolah melalui [Ausbildungssuche Bundesagentur für Arbeit](https://web.arbeitsagentur.de/ausbildungssuche/home).
-- **Panduan Jerman untuk pelamar dari luar negeri** · Mulai dari [Make it in Germany](https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany/find).
-- **Visa nasional dari Indonesia** · Ikuti [Kedutaan Besar Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488).
-- **Latihan bahasa Jerman A1–B2** · Gunakan [Siap Ausbildung](https://muhammadfahrulazwar.github.io/siap-ausbildung/belajar/).
+### Perlu menyiapkan sesuatu dulu?
 
-### Bedakan tiga tahap pendaftaran
+- **[Dokumen dan bahasa](Dokumen-dan-Bahasa)** · Siapkan CV, ijazah, terjemahan, dan bukti bahasa.
+- **[Cek agen dan bantuan](Cek-Agen-dan-Bantuan)** · Periksa tawaran, status perusahaan penempatan, atau kanal pengaduan.
 
-1. **Cari tempat.** Pilih profesi, kota, jenis program dan tanggal mulai yang sesuai.
-2. **Lamar ke penyelenggara.** Gunakan situs karier perusahaan atau formulir sekolah. Setelah diterima, simpan kontrak atau surat penerimaan.
-3. **Urus visa sesuai tujuan.** Pengajuan visa untuk mengikuti Ausbildung dan pengajuan visa untuk mencari tempat Ausbildung memakai persyaratan berbeda. Detailnya ada di portal resmi.
+### Tiga situs resmi untuk mulai mencari
 
-**Tautan diperiksa 6 Desember 2026.** Wiki ini menyusun rujukan. Permohonan dan dokumen pribadi dikirim melalui portal penyelenggara atau instansi yang berwenang.
+- [Lowongan perusahaan · Jobsuche BA](https://www.arbeitsagentur.de/jobsuche/?suchbereich=ausbildung)
+- [Pencarian sekolah vokasi · Ausbildungssuche BA](https://web.arbeitsagentur.de/ausbildungssuche/home)
+- [Panduan pelamar dari luar negeri · Make it in Germany](https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany/find)
 
-Aplikasi belajar Siap Ausbildung mengadaptasi [Deutsch lernen](https://github.com/AndreaBonn/lerne-deutsch) karya **Andrea Bonacci**. [Sumber dan lisensi aplikasi](https://github.com/muhammadfahrulazwar/siap-ausbildung#sumber-dan-lisensi).
+<details>
+<summary>Sudah mendapat tempat atau masih mencari? Apa bedanya untuk visa?</summary>
+
+Visa untuk mengikuti Ausbildung dan visa untuk mencari tempat Ausbildung punya syarat berbeda. Kamu juga bisa mencari dan mengirim lamaran dari Indonesia. Lihat [panduan visa dan portal resminya](Visa-dari-Indonesia).
+
+</details>
+
+---
+
+**Latihan bahasa:** [Buka Siap Ausbildung A1–B2](https://muhammadfahrulazwar.github.io/siap-ausbildung/belajar/). Aplikasi ini mengadaptasi [Deutsch lernen](https://github.com/AndreaBonn/lerne-deutsch) karya **Andrea Bonacci**. [Sumber dan lisensi aplikasi](https://github.com/muhammadfahrulazwar/siap-ausbildung#sumber-dan-lisensi).
+
+*Tautan direktori diperiksa pada 6 Desember 2026. Cek jadwal dan syarat terbaru di situs penyelenggara sebelum melamar.*

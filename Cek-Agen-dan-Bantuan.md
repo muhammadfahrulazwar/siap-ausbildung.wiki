@@ -1,24 +1,23 @@
-Kamu bisa mengirim lamaran langsung ke perusahaan atau sekolah. Jika mempertimbangkan lembaga yang menawarkan kursus, penerjemahan, atau penempatan, minta penjelasan tertulis tentang peran, biaya, dan layanan yang akan kamu terima.
+[Kembali ke awal](Home) · [Visa dari Indonesia](Visa-dari-Indonesia)
 
-## Kanal pengecekan dan bantuan
+## Cek tawarannya sebelum membayar
 
-| Situs | Gunakan untuk |
-| --- | --- |
-| [KP2MI/BP2MI](https://www.kp2mi.go.id/) | Cek informasi resmi dari Indonesia, pengumuman program, dan kontak bantuan. Pendaftaran tiap program mengikuti pengumuman resmi yang bersangkutan. |
-| [Anjungan Informasi Mandiri KP2MI/BP2MI](https://aim.kp2mi.go.id/) | Buka **Daftar P3MI**, **Daftar P3MI yang Dicabut Izin**, atau daftar kantor layanan daerah. Jika pihak tersebut mengaku berizin sebagai perusahaan penempatan, cocokkan nama badan usaha dan konfirmasikan statusnya ke instansi. |
-| [Informasi pengaduan KP2MI/BP2MI](https://aim.kp2mi.go.id/pengaduan/info_adu) | Temukan jalur pengaduan dan pengecekan tiket di layanan resmi terkait pekerja migran. |
-| [Working and Living in Germany · Hotline](https://www.make-it-in-germany.com/en/advice-support/hotline) | Konsultasi resmi dalam bahasa Jerman atau Inggris mengenai pencarian posisi, pengakuan kualifikasi, belajar bahasa, dan visa. |
-| [Kedutaan Besar Jerman Jakarta · Visa Nasional](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488) | Cek instruksi visa dan peringatan resmi tentang perantara janji temu. |
+1. **Konfirmasi tempat Ausbildung.** Minta nama perusahaan atau sekolah di Jerman, lalu hubungi penyelenggara melalui kontak yang kamu temukan di situs resminya.
+2. **Cek izin jika pihaknya mengaku sebagai perusahaan penempatan.** Cari nama badan usaha di [Anjungan Informasi Mandiri KP2MI/BP2MI](https://aim.kp2mi.go.id/), termasuk di menu **Daftar P3MI yang Dicabut Izin**. Konfirmasikan status ke instansi.
+3. **Minta rincian biaya dan ketentuan tertulis.** Pisahkan biaya kursus, ujian, terjemahan, dan layanan lain. Cek rekening tujuan, pembatalan, serta bukti pembayaran.
 
-## Sebelum membayar atau menyerahkan dokumen
+> **Perlu diperiksa lagi:** janji visa pasti lolos, klaim punya jalur khusus janji temu, tekanan untuk segera transfer, atau kontak yang hanya melalui akun pribadi. Ketentuan janji temu ada di [Kedutaan Besar Jerman Jakarta](https://jakarta.diplo.de/id-id/service-id/visa-einreise/visa-nasional-1687488).
 
-- **Verifikasi penawarannya.** Minta nama perusahaan atau sekolah di Jerman dan kontak resmi. Hubungi penyelenggara lewat alamat yang kamu temukan sendiri pada situs resminya.
-- **Minta rincian tertulis.** Pisahkan biaya kursus, ujian, terjemahan, dan layanan lain. Cek siapa penerima pembayaran, ketentuan pembatalan, serta bukti pembayaran.
-- **Perhatikan janji yang sulit diverifikasi.** Waspadai jaminan visa, janji temu “jalur khusus”, tekanan untuk transfer segera, dan komunikasi yang hanya melalui akun pribadi.
-- **Lindungi dokumen.** Kirim paspor dan berkas sensitif melalui kanal resmi yang memang memerlukannya. Simpan kontrak, iklan, pesan, dan bukti pembayaran jika perlu mengadu.
+### Kalau perlu bantuan
 
-## Saat melihat iklan “G to G Jerman”
+- **Untuk pengecekan atau pengaduan dari Indonesia:** [KP2MI/BP2MI](https://www.kp2mi.go.id/) · [Informasi pengaduan dan cek tiket](https://aim.kp2mi.go.id/pengaduan/info_adu).
+- **Untuk pertanyaan tentang mencari tempat, pengakuan kualifikasi, bahasa, atau visa:** [Hotline Working and Living in Germany](https://www.make-it-in-germany.com/en/advice-support/hotline), dalam bahasa Jerman atau Inggris.
 
-Periksa tujuan dan syarat pada pengumuman resmi. Contoh [G to G Triple Win KP2MI/BP2MI](https://kp2mi.go.id/gtog-detail/jerman/pengumuman-pendaftaran-kandidat-calon-pekerja-migran-indonesia-cpmi-perawat-program-g-to-g-di-jerman-batch-viii-tahun-2026) adalah penempatan perawat berkualifikasi. Untuk Ausbildung keperawatan, cari posisi **Pflegefachfrau/Pflegefachmann** di [portal Ausbildung](Cari-Lowongan) atau [situs karier rumah sakit](Daftar-Langsung).
+Kamu bisa [melamar langsung ke perusahaan atau sekolah](Daftar-Langsung). Kirim paspor dan berkas sensitif hanya lewat kanal resmi yang memerlukannya. Jika perlu mengadu, simpan kontrak, iklan, pesan, dan bukti pembayaran.
 
-[Mulai dari halaman utama](Home) · [Visa dari Indonesia](Visa-dari-Indonesia)
+<details>
+<summary>Apakah iklan “G to G Jerman” berarti Ausbildung?</summary>
+
+Cek tujuan program pada pengumuman resminya. Contoh [G to G Triple Win KP2MI/BP2MI](https://kp2mi.go.id/gtog-detail/jerman/pengumuman-pendaftaran-kandidat-calon-pekerja-migran-indonesia-cpmi-perawat-program-g-to-g-di-jerman-batch-viii-tahun-2026) adalah penempatan perawat berkualifikasi. Untuk Ausbildung keperawatan, cari **Pflegefachfrau/Pflegefachmann** di [portal Ausbildung](Cari-Lowongan) atau [situs karier rumah sakit](Daftar-Langsung).
+
+</details>
